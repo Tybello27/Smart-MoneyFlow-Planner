@@ -1,5 +1,5 @@
 export const product = {
-  name: "Smart MoneyFlow Planner",
+  name: "MoneyFlow OS™",
   tagline: "Automatic Budget & Savings Tracker Bundle",
   price: 27,
   totalValue: 297,
@@ -28,7 +28,7 @@ export const hero = {
   eyebrow: "Automatic Budget & Savings Tracker Bundle",
   headline: "See where your money goes.\nStart saving with a plan.",
   subheadline:
-    "Smart MoneyFlow Planner brings your monthly budget, expense tracker, bills, and savings goals together in an easy-to-use dashboard and workbook. Plan your spending and see your progress without juggling separate tools.",
+    "MoneyFlow OS™ brings your monthly budget, expense tracker, bills, and savings goals together in an easy-to-use dashboard and workbook. Plan your spending and see your progress without juggling separate tools.",
   primaryCta: "Get the Budget & Savings Bundle — $27",
   secondaryCta: "See what's inside",
   audienceLine:
@@ -72,7 +72,7 @@ export const problem = {
       ],
     },
     {
-      label: "Smart MoneyFlow Planner",
+      label: "MoneyFlow OS™",
       items: [
         "A full method with clear phases",
         "Budget, debt, savings, and goals — linked",
@@ -86,7 +86,7 @@ export const insideChecklist = {
   eyebrow: "What's inside",
   headline: "Start with your budget. Keep everything together.",
   subheadline:
-    "Start with the budget dashboard, expense tracker, bill planner, and savings goals. Your $27 purchase also includes the full Smart MoneyFlow Planner workbook and additional planning tools.",
+    "Start with the budget dashboard, expense tracker, bill planner, and savings goals. Your $27 purchase also includes the full MoneyFlow OS™ workbook and additional planning tools.",
   items: [
     { label: "127-Page Workbook", detail: "Premium financial workbook" },
     { label: "90+ Guided Worksheets", detail: "Guided financial worksheets" },
@@ -109,7 +109,7 @@ export const transformation = {
   eyebrow: "A familiar story",
   headline: "From avoiding the numbers\nto running them with calm.",
   story: [
-    "Before Smart MoneyFlow Planner, money felt like a fog. Income came in. Expenses left. And every attempt to \"get organized\" ended the same way — a half-filled spreadsheet, a forgotten app notification, and the quiet decision to try again next month.",
+    "Before MoneyFlow OS™, money felt like a fog. Income came in. Expenses left. And every attempt to \"get organized\" ended the same way — a half-filled spreadsheet, a forgotten app notification, and the quiet decision to try again next month.",
     "What changed wasn't willpower. It was structure. A single system that showed the full picture, assigned every dollar a job, and built a monthly rhythm that didn't collapse when life got loud.",
     "Clarity first. Then direction. Then a review habit that made progress visible — and sustainable.",
   ],
@@ -121,61 +121,25 @@ export const transformation = {
 };
 
 export const valueStack = {
-  eyebrow: "Everything included",
-  headline: "Your complete Smart MoneyFlow Planner bundle",
+  eyebrow: "The full system",
+  headline: "Your complete budgeting & savings bundle",
   items: [
-  {
-    "name": "Automatic Excel Budget & Savings Planner"
-  },
-  {
-    "name": "127-Page Financial Workbook"
-  },
-  {
-    "name": "90+ Guided Financial Worksheets (within the workbook)"
-  },
-  {
-    "name": "Income & Expense Tracking Tools"
-  },
-  {
-    "name": "Monthly Budget & Bill Planning Tools"
-  },
-  {
-    "name": "Savings Goal Tracker"
-  },
-  {
-    "name": "Debt Payoff Tracker"
-  },
-  {
-    "name": "Financial Goal Planner"
-  },
-  {
-    "name": "Net Worth Tracker"
-  },
-  {
-    "name": "Monthly Financial Review"
-  },
-  {
-    "name": "Student Finance Toolkit"
-  },
-  {
-    "name": "Couples Finance Toolkit"
-  },
-  {
-    "name": "Editable Digital Worksheets"
-  },
-  {
-    "name": "Printable PDF Edition"
-  }
-],
+    { name: "127-Page Premium Financial Workbook", value: 77 },
+    { name: "90+ Guided Financial Worksheets", value: 57 },
+    { name: "Interactive MoneyFlow Dashboard", value: 67 },
+    { name: "Budget, Savings, Debt & Goal Planning Systems", value: 37 },
+    { name: "Student & Couples Finance Toolkits", value: 59 },
+  ],
+  totalValue: 297,
   todayPrice: 27,
-  cta: "Get my complete planner — $27",
-  note: "One-time payment. All listed tools included. No subscription.",
+  cta: "Get the complete bundle — $27",
+  note: "One-time payment. Lifetime access to your files.",
 };
 
 export const guarantee = {
   eyebrow: "Risk removed",
   headline: "The 60-Minute Clarity Guarantee",
-  body: "Open Smart MoneyFlow Planner. Spend one focused hour with the system. If you don't feel meaningfully clearer about where your money stands and what to do next, contact us within 30 days for a full refund.",
+  body: "Open MoneyFlow OS™. Spend one focused hour with the system. If you don't feel meaningfully clearer about where your money stands and what to do next, contact us within 30 days for a full refund.",
   points: [
     "No complicated hoops",
     "No guilt for changing your mind",
@@ -206,7 +170,7 @@ export const faq = {
     {
       question: "How is this different from free templates?",
       answer:
-        "Smart MoneyFlow Planner combines a budgeting dashboard, expense and savings tracking, a guided workbook, and additional planning tools in one bundle. You can start with the essentials and explore more as you need them.",
+        "MoneyFlow OS™ combines a budgeting dashboard, expense and savings tracking, a guided workbook, and additional planning tools in one bundle. You can start with the essentials and explore more as you need them.",
     },
     {
       question: "Will this work if my income is irregular?",
@@ -216,7 +180,7 @@ export const faq = {
     {
       question: "Is there a subscription?",
       answer:
-        "No. Smart MoneyFlow Planner is a one-time purchase of $27. You receive lifetime access to your files with no recurring fees.",
+        "No. MoneyFlow OS™ is a one-time purchase of $27. You receive lifetime access to your files with no recurring fees.",
     },
     {
       question: "What if it doesn't work for me?",
