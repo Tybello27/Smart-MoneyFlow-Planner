@@ -58,7 +58,7 @@ export function ValueStack() {
             <div className="hidden lg:block mt-10 rounded-2xl overflow-hidden ring-1 ring-white/10 shadow-2xl">
               <img
                 src="/images/value-stack.jpg"
-                alt="Complete MoneyFlow OS™ product bundle"
+                alt="Complete Smart MoneyFlow Planner product bundle"
                 className="w-full aspect-[4/3] object-cover"
                 loading="lazy"
                 width={600}
@@ -79,8 +79,8 @@ export function ValueStack() {
                         <span className="text-[15px] text-cream-100/90 leading-snug">
                           {item.name}
                         </span>
-                        <span className="text-sm text-cream-200/40 tabular-nums shrink-0 line-through decoration-cream-200/30">
-                          ${item.value}
+                        <span className="text-sm text-cream-200/40 tabular-nums shrink-0 font-medium">
+                          Included
                         </span>
                       </div>
                     </StaggerItem>
@@ -89,12 +89,7 @@ export function ValueStack() {
               </div>
 
               <div className="p-6 md:p-8 bg-white/[0.03]">
-                <div className="flex items-end justify-between gap-4 mb-2">
-                  <span className="text-sm text-cream-200/50">Total value</span>
-                  <span className="text-lg text-cream-200/40 line-through tabular-nums">
-                    ${valueStack.totalValue}
-                  </span>
-                </div>
+                <p className="mb-4 text-sm text-cream-100">All of the tools above are included in your one-time purchase.</p>
 
                 <div className="flex items-end justify-between gap-4 mb-8">
                   <span className="text-base font-medium text-cream-50">
